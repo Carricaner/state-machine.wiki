@@ -2,4 +2,4 @@
 
 **[1. Configuration](./1.-Configuration)**<br/>
 
-**[2. usage](./2.-Usage)**<br/>
+**[2. Usage](./2.-Usage)**<br/>
