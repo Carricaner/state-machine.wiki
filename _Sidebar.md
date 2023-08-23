@@ -1,3 +1,3 @@
-1. **[Overview](./1.-Overview)**<br/>
+**[Wiki Home](./)**<br/>
 
-2. **[Configuration](./2.-Configuration)**<br/>
+1. **[Configuration](./2.-Configuration)**<br/>
