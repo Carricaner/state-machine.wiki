@@ -5,5 +5,5 @@ Likewise, `State pattern` is a kind of popular pattern which developers utilize 
 Therefore, this library aims at providing state machines allowing users to cope with logic with complicated state changing. Hope you like it!
 
 ## Features
-* Build state change map schematically.
+* Build state change map semantically.
 * Utilize functional library, [Vavr.io](https://www.vavr.io/) which is originated from native Java8+.
